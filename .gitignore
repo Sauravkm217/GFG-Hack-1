@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+
+# Next.js
+.next/
+out/
+
+# Misc
+.DS_Store
+*.log
